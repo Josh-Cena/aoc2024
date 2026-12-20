@@ -9,7 +9,7 @@
 
 (authors "Joshua Chen")
 
-(license LICENSE)
+(license LicenseRef-MITNC-1.0)
 
 (package
  (name aoc2024)
